@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirPods Max Styled Hero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-layer is-visible" id="bgA" aria-hidden="true"></div>
+    <div class="bg-layer" id="bgB" aria-hidden="true"></div>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="#" aria-label="Brand home">
+                <img src="assets/icons/apple.svg" alt="Apple logo" class="brand-logo">
+                <span class="brand-text">AirPods Max</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1 class="hero-title">Apple AirPods Max<br>Wireless Over‑Ear<br>Headphones.</h1>
+                    <p class="hero-sub">Active Noise Cancelling, Transparency Mode, Spatial Audio, Digital Crown for volume control. Bluetooth headphones for iPhone and more.</p>
+                    <p class="hero-price">$779.99</p>
+                    <nav class="social">
+                        <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+                        <a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="Facebook"></a>
+                        <a href="#" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt="Twitter"></a>
+                    </nav>
+                </div>
+
+                <div class="hero-slider" aria-roledescription="carousel" aria-label="Product colors">
+                    <div class="slides" id="slides">
+                        <!-- Slides populated by JS -->
+                    </div>
+                    <div class="slider-controls">
+                        <button class="ctrl prev" aria-label="Previous slide">◀</button>
+                        <div class="dots" id="dots" role="tablist" aria-label="Slide selectors"></div>
+                        <button class="ctrl next" aria-label="Next slide">▶</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
